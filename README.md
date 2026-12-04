@@ -99,5 +99,6 @@ Signing material is intentionally **outside** the repository; see
 ## Licensing
 
 All game code, art, audio, maps and narrative content in this repository were created
-originally for this project. See [ASSET_LICENSES.md](ASSET_LICENSES.md) and
-[LICENSE.md](LICENSE.md). Godot itself is distributed under the MIT license.
+originally for this project and are licensed under **GPL-3.0-only**. See
+[ASSET_LICENSES.md](ASSET_LICENSES.md) and [LICENSE.md](LICENSE.md). Godot itself is a
+separate project distributed under the MIT license.

@@ -15,3 +15,4 @@ First complete release of Crescent Command.
 - Added permanent JKS release signing, encrypted backup, fingerprint records and a
   repeatable `build-release.sh` that refuses to use any other signing identity.
 - Built signed release APK 1.0.0 (versionCode 1).
+- Project licensed under GPL-3.0-only, including generated art, audio and content.
