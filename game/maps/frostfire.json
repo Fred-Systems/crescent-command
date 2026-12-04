@@ -1,0 +1,49 @@
+{
+  "id": "frostfire",
+  "name": "Frostfire",
+  "environment": "contested",
+  "description": "An ice field and a lava field grind against each other along a molten seam.",
+  "size": [
+    22,
+    14
+  ],
+  "difficulty": 5,
+  "seed": 119,
+  "terrain": [
+    "IIIIIIIIIIPPPRPLPPLPPR",
+    "IRIIIIIIIIIPCCRPCCLRLP",
+    "IRRIIIOIIIIICCCOCCCOLL",
+    "IIRIIIIIIIIICCPPCCPLLL",
+    "OIRIIIIRRIIIPPPPPPOPPP",
+    "IIOIIORRIIIPPPRLRLCCOP",
+    "IIIIRRRIIIPPPLPLCCCPCP",
+    "IIPRCCIIIPPPORPCCCCCPR",
+    "IIRRCCCIOPPPOPRPOOPPPP",
+    "IIIRCCIIOPPLPPPPPPPPPL",
+    "IIIOIIRRRPPPRLPLRPPOPP",
+    "IIIIIIOIRRPPPPPRPPLOPL",
+    "IIIOIIRRIIIPPPRPRPRPRR",
+    "IOIIIIIIIIIIPPPPRRPLLP"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 7
+    },
+    {
+      "q": 19,
+      "r": 6
+    }
+  ],
+  "objective": {
+    "type": "domination",
+    "value": 7,
+    "target": 180
+  },
+  "unlock": 18,
+  "tags": [
+    "ice",
+    "lava",
+    "asymmetrical"
+  ]
+}

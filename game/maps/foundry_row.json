@@ -1,0 +1,48 @@
+{
+  "id": "foundry_row",
+  "name": "Foundry Row",
+  "environment": "industrial",
+  "description": "Long foundry rails and repeated conveyor rows create fast, dangerous lanes.",
+  "size": [
+    24,
+    14
+  ],
+  "difficulty": 4,
+  "seed": 111,
+  "terrain": [
+    "FFFFFFFFFFFFFFFFFFFFFFFF",
+    "FFFFFFFFFFFFFFFFFFFFFFFF",
+    "FFFFFFFFFFFFFFFFFFFFFFFF",
+    "FFRRRRFFRRRRFFRRRRFFRCCF",
+    "FFFFFFFFFFFFFFFFFFFFFCCC",
+    "FFOFFFOFFFOFFFOFFXOXFCCF",
+    "FFFFFFFFFFFFFFFFFFFFFPFF",
+    "FFPRRRFFRRRRFFRRRRFFRRRF",
+    "FFFFFFFFXFFFFFXXFFFFFFFF",
+    "FFOFFFOXFFOFFFOFFFOFFFFF",
+    "FFRRRRFFRRRRFFRRRRFFRRRF",
+    "FFFFFFCCFFFFFFCCFFFFFFFF",
+    "FFOFFFCCCFOFFFCCCFOFFFFF",
+    "FFFFFFCCFFFFFFCCFFFFFFFF"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 7
+    },
+    {
+      "q": 21,
+      "r": 6
+    }
+  ],
+  "objective": {
+    "type": "domination",
+    "value": 7,
+    "target": 180
+  },
+  "unlock": 10,
+  "tags": [
+    "rails",
+    "industrial"
+  ]
+}

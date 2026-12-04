@@ -1,0 +1,48 @@
+{
+  "id": "red_sands",
+  "name": "Red Sands",
+  "environment": "asteroid",
+  "description": "Iron-rich regolith hides scattered boulders and treacherous impact pits.",
+  "size": [
+    20,
+    14
+  ],
+  "difficulty": 3,
+  "seed": 105,
+  "terrain": [
+    "PPPPPPPPPPPPPPPPPPOP",
+    "PPPPPOPPPPPPPPPPPPOO",
+    "PPPPPOPPPPPPCCPPPPCP",
+    "PPOPPPPPPPPCCCPPPCPO",
+    "PRRPPPPPPOPCCCPPPPPP",
+    "RRORRPPPPPCOCPOPPPPP",
+    "PRRRRRPPPPPOOPPPOPRP",
+    "PRPRRPPPPPPPCCPPORPP",
+    "PPPPPPOPPPCCCCCPPPRR",
+    "PCPPPPPPPCOCROORRRRR",
+    "PPPPCCPPPPOCCCORRRRR",
+    "PPPCCCCCCRPCCPPRCPOP",
+    "PPPPCOCOCCRPPPCPPPPP",
+    "PPPPPCCCCPPCPPPPPPPP"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 7
+    },
+    {
+      "q": 17,
+      "r": 6
+    }
+  ],
+  "objective": {
+    "type": "annihilation",
+    "value": 1,
+    "target": 0
+  },
+  "unlock": 4,
+  "tags": [
+    "scattered",
+    "rocks"
+  ]
+}

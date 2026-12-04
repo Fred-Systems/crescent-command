@@ -1,0 +1,60 @@
+{
+  "id": "hades_gate",
+  "name": "Hades Gate",
+  "environment": "volcanic",
+  "description": "Four lava rivers feed a burning gate that no army has ever crossed twice.",
+  "size": [
+    26,
+    18
+  ],
+  "difficulty": 5,
+  "seed": 122,
+  "terrain": [
+    "PPPPPPPPPPPPRLRPPPPPPPPPPP",
+    "PPPPOPPPPPPORORPPPPPPOPPPP",
+    "PPPPPPPPPPPPRLPPPPPPPPPPPP",
+    "PPPPPPPPPPPPRLROPPPPPOOPPP",
+    "OPPPPOOPPPPPPPPOPPPPOPPPPP",
+    "PPPPPPPPPPPPRLRPPPPPPPPPPP",
+    "PPPPPPPPPPPPRLPLPPPPPPPPPP",
+    "PPPPPPPPPPPLPPCLPPPPPPPPPP",
+    "RRRRRRRRRPRPCCCCRPRRRPRPRR",
+    "LLLLLLLLLLLRCCCRLLLLLPPLLL",
+    "RRRRRRRRRRRPCCCCRPRRRRPPRR",
+    "PPPPPPPPPPPLRRCLPPPPPPPPPP",
+    "PPPPPPPPPPPPPPPPPPPPPPPPPP",
+    "PPPPPPPPPPPPPLRPOPPOPPPPPP",
+    "POPPPPPPPPPPOLROPPPPPPPPPP",
+    "OPPPPPPPPPPPOLRPPPPOPPPPPO",
+    "PPPPPOOPPPPPRLPPPPPPPPPPPO",
+    "PPPPPPPPPPPPRLRPPPPPPPPPPP"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 4
+    },
+    {
+      "q": 23,
+      "r": 13
+    },
+    {
+      "q": 2,
+      "r": 13
+    },
+    {
+      "q": 23,
+      "r": 4
+    }
+  ],
+  "objective": {
+    "type": "annihilation",
+    "value": 1,
+    "target": 0
+  },
+  "unlock": 21,
+  "tags": [
+    "four_way",
+    "lava"
+  ]
+}

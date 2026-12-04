@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "levels": [
+    {
+      "id": "c01",
+      "name": "First Light",
+      "map": "cradle_basin",
+      "briefing": "Concord's first lunar survey beacon has come online in Cradle Basin, and the frontier is watching. Local raiders mean to test whether this newborn colony can defend its own cradle.",
+      "objectives": [
+        {
+          "type": "destroy_hq",
+          "target": 1,
+          "description": "Destroy the raider command post in Cradle Basin."
+        }
+      ],
+      "enemies": [
+        {
+          "personality": "bastion",
+          "difficulty": "cadet"
+        }
+      ],
+      "reward": {
+        "flux": 100,
+        "ore": 120,
+        "unlock": "fusion_core"
+      },
+      "hint": "Build two harvesters before your first turret; economy buys every later gun.",
+      "tutorial_steps": [
+        "Left-click a hex to select it, then choose a building from the construction menu.",
+        "Place a regolith harvester on an ore deposit to start a steady income.",
+        "Build a solar array next to your harvester to power it.",
+        "Train a few pulse squads and scout the map edges with them.",
+        "Select an enemy HQ and right-click to order your squads to attack."
+      ]
+    },
+    {
+      "id": "c02",
+      "name": "Rim Vigil",
+      "map": "shackleton_rim",
+      "briefing": "The raiders retreat to the Shackleton Rim and call in reinforcements from the shadows. A fast-moving commander is probing the approaches, and the beacon must not fall.",
+      "objectives": [
+        {
+          "type": "destroy_hq",
+          "target": 1,
+          "description": "Overrun the forward command post on the rim."
+        }
+      ],
+      "enemies": [
+        {
+          "personality": "vanguard",
+          "difficulty": "cadet"
+        }
+      ],
+      "reward": {
+        "flux": 140,
+        "ore": 160,
+        "unlock": "laser_battery"
+      },
+      "hint": "Your opponent expands quickly, so wall the approach to your HQ with turrets.",
+      "tutorial_steps": [
+        "Use control groups to keep your starting squad together while you build.",
+        "Hold the shift key while right-clicking to queue a multi-hex patrol route."
+      ]
+    },
+    {
+      "id": "c03",
+      "name": "Spur of Contention",
+      "map": "copernicus_spur",
+      "briefing": "The Ashen Compact has claimed the ore of Copernicus Spur and dares Concord to dispute it. Winning here means holding the seams, not merely wrecking a camp.",
+      "objectives": [
+        {
+          "type": "domination",
+          "target": 6,
+          "description": "Control six ore deposits simultaneously."
+        }
+      ],
+      "enemies": [
+        {
+          "personality": "quartermaster",
+          "difficulty": "veteran"
+        }
+      ],
+      "reward": {
+        "flux": 190,
+        "ore": 220,
+        "unlock": "railgun"
+      },
+      "hint": "Cable nodes extend your power grid; use them to farm distant seams safely.",
+      "tutorial_steps": [
+        "Domination counts deposits you actually hold, so garrison each one you capture."
+      ]
+    },
+    {
+      "id": "c04",
+      "name": "Tail of Hygebra",
+      "map": "tail_of_hygebra",
+      "briefing": "A jackal pack has cut the supply corridor along the Tail of Hygebra. There is no time to win a grand battle; the convoy only needs the road to stay open.",
+      "objectives": [
+        {
+          "type": "survival",
+          "target": 240,
+          "description": "Keep at least one HQ standing for four minutes."
+        }
+      ],
+      "enemies": [
+        {
+          "personality": "jackal",
+          "difficulty": "veteran"
+        }
+      ],
+      "reward": {
+        "flux": 250,
+        "ore": 280,
+        "unlock": "shield_dome"
+      },
+      "hint": "Repair bays and a shield dome turn a small garrison into a wall.",
+      "tutorial_steps": []
+    },
+    {
+      "id": "c05",
+      "name": "Red Sands",
+      "map": "red_sands",
+      "briefing": "The Compact commits its artillery train to the Red Sands, determined to bury Concord's forward base. Their guns outrange anything you have built so far.",
+      "objectives": [
+        {
+          "type": "destroy_hq",
+          "target": 1,
+          "description": "Destroy the Compact artillery command post."
+        }
+      ],
+      "enemies": [
+        {
+          "personality": "ballistic",
+          "difficulty": "veteran"
+        }
+      ],
+      "reward": {
+        "flux": 320,
+        "ore": 360,
+        "unlock": "mortar_emplacement"
+      },
+      "hint": "Flank around the barrages; static turrets cannot follow a moving squad.",
+      "tutorial_steps": []
+    },
+    {
+      "id": "c06",
+      "name": "Forge Convergence",
+      "map": "vesta_forge",
+      "briefing": "The Helix Syndicate joins the contest at Vesta Forge, selling guns to whoever pays and claiming the high ground. Three powers now converge on one industrial spine.",
+      "objectives": [
+        {
+          "type": "domination",
+          "target": 8,
+          "description": "Control eight ore deposits at once."
+        }
+      ],
+      "enemies": [
+        {
+          "personality": "vanguard",
+          "difficulty": "ace"
+        }
+      ],
+      "reward": {
+        "flux": 400,
+        "ore": 440,
+        "unlock": "siege_launcher"
+      },
+      "hint": "Strike at the Syndicate's relay network first to blind their expansion.",
+      "tutorial_steps": []
+    },
+    {
+      "id": "c07",
+      "name": "Glacier Run",
+      "map": "glacier_run",
+      "briefing": "On the frozen moon, Concord finds an abandoned survey array broadcasting in a machine hand. Something is listening through the ice, and its probes do not retreat.",
+      "objectives": [
+        {
+          "type": "survival",
+          "target": 300,
+          "description": "Hold your positions for five minutes against the probe swarm."
+        }
+      ],
+      "enemies": [
+        {
+          "personality": "architect",
+          "difficulty": "ace"
+        }
+      ],
+      "reward": {
+        "flux": 490,
+        "ore": 540,
+        "unlock": "radar_array"
+      },
+      "hint": "Radar arrays reveal incoming probes early enough to reposition your guns.",
+      "tutorial_steps": []
+    },
+    {
+      "id": "c08",
+      "name": "Ember Fields",
+      "map": "ember_fields",
+      "briefing": "The machine chorus speaks plainly now, and the Compact accepts its alliance. Two warlords share the Ember Fields, and both want the same smoking ruins.",
+      "objectives": [
+        {
+          "type": "destroy_hq",
+          "target": 2,
+          "description": "Destroy both rival command posts in the Ember Fields."
+        }
+      ],
+      "enemies": [
+        {
+          "personality": "jackal",
+          "difficulty": "ace"
+        },
+        {
+          "personality": "ballistic",
+          "difficulty": "ace"
+        }
+      ],
+      "reward": {
+        "flux": 590,
+        "ore": 650,
+        "unlock": "plasma_mortar"
+      },
+      "hint": "Do not let the raider and the gunner reinforce each other; split their fronts.",
+      "tutorial_steps": []
+    },
+    {
+      "id": "c09",
+      "name": "Foundry Row",
+      "map": "foundry_row",
+      "briefing": "Foundry Row is the last human-held industrial belt, and both the Syndicate and the machine architect mean to seize its forges. If the foundries fall, so does the frontier.",
+      "objectives": [
+        {
+          "type": "domination",
+          "target": 10,
+          "description": "Control ten ore deposits in the industrial belt."
+        }
+      ],
+      "enemies": [
+        {
+          "personality": "quartermaster",
+          "difficulty": "ace"
+        },
+        {
+          "personality": "architect",
+          "difficulty": "ace"
+        }
+      ],
+      "reward": {
+        "flux": 700,
+        "ore": 780,
+        "unlock": "phase_spire"
+      },
+      "hint": "A phase spire lets you reinforce a contested seam before the enemy can dig in.",
+      "tutorial_steps": []
+    },
+    {
+      "id": "c10",
+      "name": "Orbital Dock",
+      "map": "orbital_dock",
+      "briefing": "Concord's evacuation fleet gathers at Orbital Dock, and the enemy knows it. A fortress commander and a rush commander have joined forces to seal the only way home.",
+      "objectives": [
+        {
+          "type": "destroy_hq",
+          "target": 2,
+          "description": "Destroy both blockading command posts and secure the dock."
+        }
+      ],
+      "enemies": [
+        {
+          "personality": "bastion",
+          "difficulty": "nightmare"
+        },
+        {
+          "personality": "vanguard",
+          "difficulty": "nightmare"
+        }
+      ],
+      "reward": {
+        "flux": 830,
+        "ore": 920,
+        "unlock": "jump_gate"
+      },
+      "hint": "Break the outer fortress first; the rush force collapses once its anchor is gone.",
+      "tutorial_steps": []
+    },
+    {
+      "id": "c11",
+      "name": "Clash of Crowns",
+      "map": "clash_of_crowns",
+      "briefing": "At Clash of Crowns every surviving rival meets: the gunner, the raider and the quartermaster, each backed by the machine chorus. The frontier will belong to whoever holds the most ground when the dust clears.",
+      "objectives": [
+        {
+          "type": "domination",
+          "target": 12,
+          "description": "Control twelve ore deposits against three warlords."
+        }
+      ],
+      "enemies": [
+        {
+          "personality": "ballistic",
+          "difficulty": "nightmare"
+        },
+        {
+          "personality": "jackal",
+          "difficulty": "nightmare"
+        },
+        {
+          "personality": "quartermaster",
+          "difficulty": "nightmare"
+        }
+      ],
+      "reward": {
+        "flux": 980,
+        "ore": 1100,
+        "unlock": "nova_warhead"
+      },
+      "hint": "Three enemies means three weak borders; never let them merge into one front.",
+      "tutorial_steps": []
+    },
+    {
+      "id": "c12",
+      "name": "Hades Gate",
+      "map": "hades_gate",
+      "briefing": "The machine chorus has opened Hades Gate and drawn its last defenders around it: the architect that modeled this war, the bastion that shields it and the jackal that hunts what escapes. There is no further line to retreat to.",
+      "objectives": [
+        {
+          "type": "destroy_hq",
+          "target": 3,
+          "description": "Destroy all three command posts and shut the gate."
+        }
+      ],
+      "enemies": [
+        {
+          "personality": "architect",
+          "difficulty": "nightmare"
+        },
+        {
+          "personality": "bastion",
+          "difficulty": "nightmare"
+        },
+        {
+          "personality": "jackal",
+          "difficulty": "nightmare"
+        }
+      ],
+      "reward": {
+        "flux": 1200,
+        "ore": 1400,
+        "unlock": ""
+      },
+      "hint": "Kill the architect first; without its sensors the other two are only guns.",
+      "tutorial_steps": []
+    }
+  ]
+}

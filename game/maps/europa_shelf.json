@@ -1,0 +1,50 @@
+{
+  "id": "europa_shelf",
+  "name": "Europa Shelf",
+  "environment": "frozen_moon",
+  "description": "Broad ice shelves are split by deep fractures and dark, round melt lakes.",
+  "size": [
+    20,
+    12
+  ],
+  "difficulty": 3,
+  "seed": 108,
+  "terrain": [
+    "IIIIIIIIIIIIIIIIIIII",
+    "IIIIIIICCIIIIIIIIIOI",
+    "IIIRRRRCCCPRRRPIIIII",
+    "IOPIIRRCCRRRROPIIIII",
+    "OOIIIRPPORRPCCOPOPII",
+    "PIRRRPOPPPIOCCPRRPPP",
+    "PPPCCPPPPPPPCCPPPPOP",
+    "PPOCCPPPPPPPROROPPPP",
+    "PPPCCRPPOCRRRPIIIPPP",
+    "POCCCPPCCCPPPIIIIPPP",
+    "IIICCPPPCCIIIIOOIIII",
+    "OOIIIPPPPIIIIIIIIIII"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 3
+    },
+    {
+      "q": 17,
+      "r": 9
+    },
+    {
+      "q": 10,
+      "r": 2
+    }
+  ],
+  "objective": {
+    "type": "annihilation",
+    "value": 1,
+    "target": 0
+  },
+  "unlock": 7,
+  "tags": [
+    "three_way",
+    "ice"
+  ]
+}

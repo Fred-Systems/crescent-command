@@ -1,0 +1,58 @@
+{
+  "id": "clash_of_crowns",
+  "name": "Clash of Crowns",
+  "environment": "contested",
+  "description": "Four fortified corners face off around a crown of exposed ore.",
+  "size": [
+    26,
+    16
+  ],
+  "difficulty": 5,
+  "seed": 120,
+  "terrain": [
+    "PPCCCPPPPPPPPPPPPPPPPPPPPP",
+    "PPCCPPPPPPPPPPPPPPPPPPPPPP",
+    "PPPRRRPPPPPPPPPPCCPPRRRPPP",
+    "PPRPPOPPPPPPPPPCCCPRPPPPOP",
+    "PPRPPPPPPPPPPPPPCCOOPPPRPP",
+    "PPRPPCCPPPPOOOOPPPPPPPRPPP",
+    "PPORRCCCPPPOOOOOPPPPPPRPPP",
+    "PPPPPCCPPPPPPCPPPPPPPPPPPP",
+    "PPPPPPPPPPOOPPPOOPPPPPPPPP",
+    "PPPRPPPPPPPPCCOPPPPPPRRPPP",
+    "PPPOPPPPPPPOOOOOPPPPOPPRPP",
+    "PORPPPOPPPPCCOOPPPPPPPPRPP",
+    "PPPPPPRPPPPCCCPPPPPPRPPRPP",
+    "PPPRRRPPPPPCCPPPPPPORRRPPP",
+    "PPPPPPPPPPPPPPPPPPPPPPPPPP",
+    "PPPPPPPPPPPPPPPPPPPPPPPPPP"
+  ],
+  "starts": [
+    {
+      "q": 3,
+      "r": 3
+    },
+    {
+      "q": 22,
+      "r": 12
+    },
+    {
+      "q": 3,
+      "r": 12
+    },
+    {
+      "q": 22,
+      "r": 3
+    }
+  ],
+  "objective": {
+    "type": "domination",
+    "value": 8,
+    "target": 200
+  },
+  "unlock": 19,
+  "tags": [
+    "four_way",
+    "contested"
+  ]
+}

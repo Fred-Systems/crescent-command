@@ -1,0 +1,46 @@
+{
+  "id": "cinder_choke",
+  "name": "Cinder Choke",
+  "environment": "volcanic",
+  "description": "A lava curtain blocks the whole map except for one blistering stone bridge.",
+  "size": [
+    20,
+    12
+  ],
+  "difficulty": 5,
+  "seed": 118,
+  "terrain": [
+    "PPPOPOPPPRLRPPPPPPPP",
+    "PPPPPPPPPRLRPCCPPPPP",
+    "PPPPPOPPPRLRPCCCPPPP",
+    "PPPPPPPPPRLRPCCPPPPP",
+    "PPPOPPPPPRLRPPPPPPOP",
+    "PPPPPCCPPPPPPPPPPPPP",
+    "PPPPPCCCPPPPPPCCPPPP",
+    "PPPPCCCPPPPPPOCCPPOP",
+    "PPOOPOCOPRLRPOCCPOPP",
+    "PPPPCCCPPRLRPOPPPPPP",
+    "PPPPPCCPPRLROPPOPPPP",
+    "PPPPPPPPPRLRPPPPPPPP"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 6
+    },
+    {
+      "q": 17,
+      "r": 5
+    }
+  ],
+  "objective": {
+    "type": "survival",
+    "value": 240,
+    "target": 0
+  },
+  "unlock": 17,
+  "tags": [
+    "choke",
+    "lava"
+  ]
+}

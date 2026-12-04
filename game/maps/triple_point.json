@@ -1,0 +1,54 @@
+{
+  "id": "triple_point",
+  "name": "Triple Point",
+  "environment": "contested",
+  "description": "Three ridges meet at a contested ore bowl that all three powers covet.",
+  "size": [
+    24,
+    16
+  ],
+  "difficulty": 4,
+  "seed": 114,
+  "terrain": [
+    "PPPPPPPPPPPOPPPOPPPPPPPP",
+    "PPPPPPPPPPPPPPPPPPPPPPPP",
+    "PPPPPPPPPPPPPPPOPPPPPPPP",
+    "PPPPPPPPPPPPPPPPPPPPPPPP",
+    "PPPPPPPPROPPPPPPPPPPPPPP",
+    "PPPPPPPRRROOORRRPPPPPPPP",
+    "PPPPPPPRRRRRRRRRRPPPPPPP",
+    "PPPPPPPRRRRRRRRRRPPPPPPP",
+    "PPPPPPPPPORRRRRRPPPCCPPP",
+    "PPPPPPPPPORRRROPPPCCCPPP",
+    "PPPPPPPPPPOPPPOPPPPCCPPP",
+    "PPPPPPOPPPPPPCCPOPPPPPPP",
+    "POPPPPPPPPPPPCCCCCPPPPPP",
+    "PPPPPPPPPPPPPCCCCCPPPPPP",
+    "PPOPPPOPPPPPPPPPCCOPOOPP",
+    "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ],
+  "starts": [
+    {
+      "q": 3,
+      "r": 4
+    },
+    {
+      "q": 20,
+      "r": 4
+    },
+    {
+      "q": 12,
+      "r": 13
+    }
+  ],
+  "objective": {
+    "type": "domination",
+    "value": 7,
+    "target": 180
+  },
+  "unlock": 13,
+  "tags": [
+    "three_way",
+    "contested"
+  ]
+}

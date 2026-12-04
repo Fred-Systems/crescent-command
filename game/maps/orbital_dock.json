@@ -1,0 +1,60 @@
+{
+  "id": "orbital_dock",
+  "name": "Orbital Dock",
+  "environment": "contested",
+  "description": "Four docking platforms float over the void, joined by fragile central spans.",
+  "size": [
+    26,
+    18
+  ],
+  "difficulty": 4,
+  "seed": 112,
+  "terrain": [
+    "CCCCCCCCCCCCCCCCCCCCCCCCCC",
+    "CFFFFFFFFFFFCCFFFFFXFFFFFC",
+    "CFFFFFFFFFFFFFFFFFFFFFFFFC",
+    "CFPFFFOFFFFFFFFFFFOFOFFPFC",
+    "CFFFFFFOFFFFFFFFFFFFFFFFFC",
+    "CFFFFFFFOFFFFFFFOFFFOFFFFC",
+    "CFFFFFOFFFFFFFFFFXFFFFFFFC",
+    "CFFFFFFFFFOFFFFOFFFFFFFFFC",
+    "CCCXCCCCCCOCFFCCCCCCCCCCCC",
+    "CXFFFFFFFFFFFOFFFFFFFFFFCC",
+    "CCFFFFFFFFFFOFFFFFFFFFFFCC",
+    "CFFFFFFFFFFFFFFFFFFFFFFFFC",
+    "CFFFFOFFFFFFFFFFFFFFFOFFFC",
+    "CFFFFFOFFFFFFFFFFFFFOFFFFC",
+    "CFPFFFFFOFFFFFFFFFFFFXFPFC",
+    "CFFFOFFFFFFFFFFFFFFOFFFFFC",
+    "CFFFFFFFFXFFCCFFFFFFFFFFFC",
+    "CCCCCCCCCCCCCCCCCCCCCCCCCC"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 3
+    },
+    {
+      "q": 23,
+      "r": 14
+    },
+    {
+      "q": 2,
+      "r": 14
+    },
+    {
+      "q": 23,
+      "r": 3
+    }
+  ],
+  "objective": {
+    "type": "domination",
+    "value": 8,
+    "target": 180
+  },
+  "unlock": 11,
+  "tags": [
+    "four_way",
+    "platforms"
+  ]
+}

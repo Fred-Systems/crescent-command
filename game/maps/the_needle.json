@@ -1,0 +1,50 @@
+{
+  "id": "the_needle",
+  "name": "The Needle",
+  "environment": "highlands",
+  "description": "A single towering ridge wall divides the map, pierced by only two passes.",
+  "size": [
+    18,
+    16
+  ],
+  "difficulty": 5,
+  "seed": 117,
+  "terrain": [
+    "PPPPPPPPPRRPPPPPPP",
+    "PPPOPPPPPPPPPPPPPP",
+    "PPOPPPPPPPPPPPPPPP",
+    "PPPPPPPPPPPPCCPPPP",
+    "PPPPOPCCPPPPCCCPPP",
+    "PPPPOCCCPPPPCCPPPP",
+    "PPPPPPCCPRRPCOPPPP",
+    "POPPPPPPPRRCCCOPPP",
+    "PPPPPPPPPRRPCCPPPP",
+    "PPPOOPOPPPPOPPPPPP",
+    "PPPPPPPPPPOPPPOPPP",
+    "PPPPPPPPPPPPCCPPPP",
+    "PPPPPCCPPPPOCCCPPP",
+    "PPPPCCCPPPPPCCCPPP",
+    "PPPPPCCPPRRPPCOPPP",
+    "PPPPPPPPPRRPPPPPPP"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 8
+    },
+    {
+      "q": 15,
+      "r": 7
+    }
+  ],
+  "objective": {
+    "type": "annihilation",
+    "value": 1,
+    "target": 0
+  },
+  "unlock": 16,
+  "tags": [
+    "choke",
+    "vertical"
+  ]
+}

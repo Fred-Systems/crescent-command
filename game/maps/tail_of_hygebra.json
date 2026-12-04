@@ -1,0 +1,54 @@
+{
+  "id": "tail_of_hygebra",
+  "name": "Tail of Hygebra",
+  "environment": "lunar_plain",
+  "description": "A broken spine of mountains cuts the long Hygebga plain into warring wedges.",
+  "size": [
+    24,
+    16
+  ],
+  "difficulty": 3,
+  "seed": 104,
+  "terrain": [
+    "PPCCRPPPPPPPPPPPPPPPPPPP",
+    "PCCCRPPPPPPPPPPPOPPPPPOP",
+    "PPCORRPPPPPPPPPPPPPPPPOP",
+    "PPPRROCCPPPPCCPPPPPPPPPP",
+    "PPPPRPCCCCRPCCCPPPPPPPPP",
+    "PPOPPPCCCCRPCCPPOPPPPPPP",
+    "PPPPPPPPOCRPPPPPCCPPPPPP",
+    "PPPPPPPPRRPPPPPCCCPPPPPP",
+    "PPPPPPPPPOPPPCCRCCPPPPPP",
+    "PPPPPPPPPPPPCCCCPPPPPPPP",
+    "PPPPPPPPPPPOCOCCCOPPPPPP",
+    "PPPOPOPPPPCCCRCCPOPRPPPP",
+    "PPPPPPPPPPPCCPPPPPPRRPPP",
+    "PPPPOPPPPPPPPPPPPPRRORPP",
+    "PPPPPPPOPPPPPPPPPOPRRRRP",
+    "PPPPPPPPPPPPPPPPPPPRRRPP"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 3
+    },
+    {
+      "q": 21,
+      "r": 12
+    },
+    {
+      "q": 12,
+      "r": 8
+    }
+  ],
+  "objective": {
+    "type": "annihilation",
+    "value": 1,
+    "target": 0
+  },
+  "unlock": 3,
+  "tags": [
+    "three_way",
+    "ridge"
+  ]
+}

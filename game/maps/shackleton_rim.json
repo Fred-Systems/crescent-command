@@ -1,0 +1,47 @@
+{
+  "id": "shackleton_rim",
+  "name": "Shackleton Rim",
+  "environment": "crater_field",
+  "description": "Two nested crater rings guard the ore-rich annulus of an ancient impact.",
+  "size": [
+    20,
+    13
+  ],
+  "difficulty": 2,
+  "seed": 102,
+  "terrain": [
+    "PPPPPPPPPPPPPPPPPPPP",
+    "PPPPPPPCCPPPPOPPPPCC",
+    "PPPPPPPCPPPOPPPPPPCC",
+    "PPPPPPCPOPPPPCPPPPCC",
+    "PPPPPPCPPCPPPPPPPPPP",
+    "PPPPPPPOOOPCPPOOPPPP",
+    "PPPPPPPOCPPPCPPPPPPP",
+    "PPPPPPPPOPOOPPPCOPPP",
+    "PPPPPPPPPCCPOOCCCCCC",
+    "PPPPPPPPCCCPPCPCCCCC",
+    "PPPPPPPOPOCPPCPPPPCC",
+    "PPPPPPPCPPPPOPPPPPPP",
+    "PPPPPPPPPPPPPPPPPPPP"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 6
+    },
+    {
+      "q": 17,
+      "r": 6
+    }
+  ],
+  "objective": {
+    "type": "annihilation",
+    "value": 1,
+    "target": 0
+  },
+  "unlock": 1,
+  "tags": [
+    "craters",
+    "symmetrical"
+  ]
+}

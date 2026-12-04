@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "personalities": [
+    {
+      "id": "bastion",
+      "name": "Warden Sol Marna",
+      "description": "A patient frontier commander who rings her base in layered fire and never leaves a flank open.",
+      "weights": {
+        "expand": 0.4,
+        "economy": 1.2,
+        "defense": 1.9,
+        "attack": 0.4,
+        "research": 0.8
+      },
+      "preferred_buildings": [
+        "shield_dome",
+        "pulse_turret",
+        "laser_battery",
+        "repair_bay"
+      ],
+      "preferred_weapons": [
+        "pulse_bolt",
+        "flak_burst"
+      ],
+      "reaction_delay": 1.4,
+      "risk_tolerance": 0.2,
+      "color": "#4fa3d1",
+      "taunts": [
+        "You will break against the wall before you reach the door.",
+        "Every crater here has already been measured for your grave."
+      ]
+    },
+    {
+      "id": "vanguard",
+      "name": "Spearhead Ivo Kade",
+      "description": "A rush commander who seeds outposts faster than opponents can scout and wins with direct fire.",
+      "weights": {
+        "expand": 1.8,
+        "economy": 1.1,
+        "defense": 0.7,
+        "attack": 1.4,
+        "research": 0.6
+      },
+      "preferred_buildings": [
+        "solar_array",
+        "regolith_harvester",
+        "laser_battery",
+        "jump_gate"
+      ],
+      "preferred_weapons": [
+        "laser_lance",
+        "pulse_bolt"
+      ],
+      "reaction_delay": 0.7,
+      "risk_tolerance": 0.7,
+      "color": "#e8b24a",
+      "taunts": [
+        "By the time you choose a site, I will own the horizon.",
+        "Move fast, hit first, keep moving. Try to keep up."
+      ]
+    },
+    {
+      "id": "ballistic",
+      "name": "Siege-Minder Orra Vale",
+      "description": "An artillery doctrinaire who wins from beyond reply range with patient, methodical barrages.",
+      "weights": {
+        "expand": 0.9,
+        "economy": 0.9,
+        "defense": 0.8,
+        "attack": 1.6,
+        "research": 1.3
+      },
+      "preferred_buildings": [
+        "mortar_emplacement",
+        "railgun",
+        "siege_launcher",
+        "missile_silo",
+        "microwave_relay"
+      ],
+      "preferred_weapons": [
+        "mortar_shell",
+        "plasma_mortar",
+        "cruise_missile",
+        "cluster_bomb"
+      ],
+      "reaction_delay": 1.1,
+      "risk_tolerance": 0.5,
+      "color": "#d9713f",
+      "taunts": [
+        "The first shell is a question. The rest are the answer.",
+        "Nothing you build can hide from a firing solution."
+      ]
+    },
+    {
+      "id": "quartermaster",
+      "name": "Quartermaster Dess Halloway",
+      "description": "A logistics master who outpaces rivals with efficient extraction and a wider, richer network.",
+      "weights": {
+        "expand": 1.5,
+        "economy": 1.9,
+        "defense": 1.0,
+        "attack": 0.6,
+        "research": 1.0
+      },
+      "preferred_buildings": [
+        "regolith_harvester",
+        "helium_pump",
+        "solar_array",
+        "fusion_core",
+        "cable_node",
+        "command_relay"
+      ],
+      "preferred_weapons": [
+        "pulse_bolt",
+        "seeker_missile"
+      ],
+      "reaction_delay": 1.3,
+      "risk_tolerance": 0.3,
+      "color": "#6fbf73",
+      "taunts": [
+        "I counted every ore seam before you finished unpacking.",
+        "You are fighting a budget, and I already won it."
+      ]
+    },
+    {
+      "id": "jackal",
+      "name": "Jackal Nyx Rook",
+      "description": "A relentless raider who hits weak borders with fast strike teams and never defends a fixed line.",
+      "weights": {
+        "expand": 1.0,
+        "economy": 0.6,
+        "defense": 0.4,
+        "attack": 2.0,
+        "research": 0.5
+      },
+      "preferred_buildings": [
+        "point_defense",
+        "pulse_turret",
+        "jump_gate",
+        "decoy_beacon"
+      ],
+      "preferred_weapons": [
+        "seeker_missile",
+        "ion_burst",
+        "emp_pulse"
+      ],
+      "reaction_delay": 0.5,
+      "risk_tolerance": 0.95,
+      "color": "#cc4d63",
+      "taunts": [
+        "Your perimeter has a hole. I am already inside it.",
+        "Run your guns hot. I like them better that way."
+      ]
+    },
+    {
+      "id": "architect",
+      "name": "Architect-Eidolon Sera Voss",
+      "description": "A cold systems thinker who layers sensors, countermeasures and research into an unreadable defense.",
+      "weights": {
+        "expand": 0.7,
+        "economy": 1.0,
+        "defense": 1.5,
+        "attack": 0.7,
+        "research": 1.9
+      },
+      "preferred_buildings": [
+        "research_lab",
+        "radar_array",
+        "phase_spire",
+        "shield_dome",
+        "emp_node"
+      ],
+      "preferred_weapons": [
+        "emp_pulse",
+        "spy_probe",
+        "jammer_drone",
+        "phase_lance"
+      ],
+      "reaction_delay": 0.9,
+      "risk_tolerance": 0.4,
+      "color": "#9a7cd6",
+      "taunts": [
+        "Your moves were in my model three cycles ago.",
+        "Knowledge is the only terrain that cannot be cratered."
+      ]
+    }
+  ]
+}

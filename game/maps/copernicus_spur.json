@@ -1,0 +1,48 @@
+{
+  "id": "copernicus_spur",
+  "name": "Copernicus Spur",
+  "environment": "highlands",
+  "description": "Parallel ridge walls split the spur into three narrow, ore-bearing lanes.",
+  "size": [
+    22,
+    14
+  ],
+  "difficulty": 2,
+  "seed": 103,
+  "terrain": [
+    "PPPPPPRPPPPPPPPPPPPPPP",
+    "PPPPPPRRPPPPPPPRPPPPPP",
+    "PPPPPOOPPPPPPRPPCCPPPP",
+    "PPPPPPPPPPPPPPPCCCPPPP",
+    "PPPOPPPPPPPPPPPPCCPPPP",
+    "PPPPPOPPPPPPPPRPPOPPPP",
+    "OPPPPPPRPPPPPPRRPPOPOP",
+    "PPPPPRRPPPPOORRPPPCCPP",
+    "PPPPPPRPOOPPPPRPPPCCCO",
+    "PPPPPPRPPPPPPPRPPOCPPP",
+    "PPPPPPPPCCPPPPPPPPPPPP",
+    "PPPPPCCCCCPPOPPRPPPPPP",
+    "PPPPPCCCCCPPPRPPPPPPPP",
+    "PPPPPCCPPPPPPPPPPPPPPP"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 4
+    },
+    {
+      "q": 19,
+      "r": 9
+    }
+  ],
+  "objective": {
+    "type": "domination",
+    "value": 5,
+    "target": 120
+  },
+  "unlock": 2,
+  "tags": [
+    "lanes",
+    "asymmetrical"
+  ]
+}

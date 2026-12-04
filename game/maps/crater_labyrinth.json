@@ -1,0 +1,50 @@
+{
+  "id": "crater_labyrinth",
+  "name": "Crater Labyrinth",
+  "environment": "crater_field",
+  "description": "A dense field of pits forms a maze of narrow, ambush-ready corridors.",
+  "size": [
+    22,
+    16
+  ],
+  "difficulty": 5,
+  "seed": 116,
+  "terrain": [
+    "PPPPPCCCCPPPPPPPPPPCCP",
+    "PPPPCCCCCPPPPPPPPPCCCP",
+    "PPPPPCCCCPCCPPPPPPOCCP",
+    "PPPPOPCCPCCCPPPPPPOPOP",
+    "PPPPPPPPPPCCPPPPOPCCPP",
+    "PPPPPPPOPPPPPPCCOCCCPP",
+    "PCCCCPPPPPPPPPPPPPPPPP",
+    "PPPPOCCPCCPPCCCCCCCPPP",
+    "PCPCPPPPPPPPPPCOOCCCPP",
+    "PCCCCOOCCCCPOPOPPPCPPP",
+    "POCCCCOCCCCCPCCPPPPPPP",
+    "PCCCCCCCCCOCPCCPPPCPPP",
+    "PPOCPCCCCPCCCPPPPPPPPP",
+    "PPPPPCCCPPCCPPCCCPCPPP",
+    "PPPPPPCCPPCCPPCCCCCCCC",
+    "PPPPPCCCPCCCPCCCCCCCCC"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 8
+    },
+    {
+      "q": 19,
+      "r": 7
+    }
+  ],
+  "objective": {
+    "type": "annihilation",
+    "value": 1,
+    "target": 0
+  },
+  "unlock": 15,
+  "tags": [
+    "maze",
+    "craters"
+  ]
+}

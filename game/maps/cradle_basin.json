@@ -1,0 +1,46 @@
+{
+  "id": "cradle_basin",
+  "name": "Cradle Basin",
+  "environment": "lunar_plain",
+  "description": "A shallow lunar basin ringed by broken highlands, ideal for a first clash.",
+  "size": [
+    18,
+    12
+  ],
+  "difficulty": 1,
+  "seed": 101,
+  "terrain": [
+    "RRRPPPPRRRRRPPPRRR",
+    "RPPPPPPPPOCPPPPPPR",
+    "RPPPPPPPPOCCPPPPPR",
+    "RPPPPPOOPCCPPPPPPR",
+    "RPPPPPPPPPPPCCCPPR",
+    "RPOPPPOPPPPCOCCPPR",
+    "ROPPPPPPPPPCCOCPPR",
+    "RPPOPPPOPPOCCPPPPR",
+    "RPPPPPPCCPPCCPPPOR",
+    "RPPPPPCCCPPOPPPPPR",
+    "RPPPPPPCCOPPPPPPPR",
+    "RRRPPPPRRRROPPPRRR"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 6
+    },
+    {
+      "q": 15,
+      "r": 5
+    }
+  ],
+  "objective": {
+    "type": "annihilation",
+    "value": 1,
+    "target": 0
+  },
+  "unlock": 0,
+  "tags": [
+    "intro",
+    "symmetrical"
+  ]
+}

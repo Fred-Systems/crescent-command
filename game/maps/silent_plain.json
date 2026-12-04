@@ -1,0 +1,44 @@
+{
+  "id": "silent_plain",
+  "name": "Silent Plain",
+  "environment": "lunar_plain",
+  "description": "A compact, almost empty plain where a quick raid can decide everything.",
+  "size": [
+    14,
+    10
+  ],
+  "difficulty": 1,
+  "seed": 115,
+  "terrain": [
+    "PPPPPPPPPPPPPP",
+    "PPPPRRPRRPPPPP",
+    "PPPPPOPCOPOPPP",
+    "PPPCOPCCCPPPPP",
+    "PPPCCCPOCPOPOP",
+    "PPPOCPOPPPPPPP",
+    "PPPCCCPPPPPPPP",
+    "PPPCCPPOPOOPPP",
+    "PPPPPRRPRRPPPP",
+    "PPPPPPPPPPPPPP"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 5
+    },
+    {
+      "q": 11,
+      "r": 4
+    }
+  ],
+  "objective": {
+    "type": "survival",
+    "value": 180,
+    "target": 0
+  },
+  "unlock": 14,
+  "tags": [
+    "small",
+    "open"
+  ]
+}

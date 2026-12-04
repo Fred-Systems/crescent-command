@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "difficulties": [
+    {
+      "id": "cadet",
+      "name": "Cadet",
+      "decision_interval": 3.5,
+      "accuracy_modifier": 0.75,
+      "economy_efficiency": 0.8,
+      "aggression_modifier": 0.6,
+      "description": "Slow, forgiving opponents with inaccurate fire and cautious expansion."
+    },
+    {
+      "id": "veteran",
+      "name": "Veteran",
+      "decision_interval": 2.4,
+      "accuracy_modifier": 0.88,
+      "economy_efficiency": 0.9,
+      "aggression_modifier": 0.9,
+      "description": "Competent commanders that punish obvious mistakes but rarely press a lucky advantage."
+    },
+    {
+      "id": "ace",
+      "name": "Ace",
+      "decision_interval": 1.4,
+      "accuracy_modifier": 0.98,
+      "economy_efficiency": 0.97,
+      "aggression_modifier": 1.15,
+      "description": "Sharp opponents that react quickly, shoot straight and exploit exposed flanks."
+    },
+    {
+      "id": "nightmare",
+      "name": "Nightmare",
+      "decision_interval": 0.7,
+      "accuracy_modifier": 1.05,
+      "economy_efficiency": 1.0,
+      "aggression_modifier": 1.4,
+      "description": "Relentless adversaries that decide in an instant and never waste a resource or an opening."
+    }
+  ]
+}

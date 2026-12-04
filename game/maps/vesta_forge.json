@@ -1,0 +1,48 @@
+{
+  "id": "vesta_forge",
+  "name": "Vesta Forge",
+  "environment": "industrial",
+  "description": "A grid of factory blocks and service walls turned into a fortified battlefield.",
+  "size": [
+    22,
+    14
+  ],
+  "difficulty": 3,
+  "seed": 106,
+  "terrain": [
+    "FFFFFFFFOFFFFFFFFFFFFF",
+    "FFFFFFFFOFFFFFFFFFFFFF",
+    "FFFFFOFFOFFRFFFFROFOFF",
+    "FOFFFRFFFOXRFFFFOFFOFF",
+    "FFORROFFFRRRFFFRRRFFFF",
+    "FFFFFFFFFFFFFFFFFFFFFF",
+    "FFFFFFFFFFFFFFFFXFFPFF",
+    "FFPFFRFFFFFRFFFFRFFFFF",
+    "FFFFFRFFFFFRFXFFROFFFF",
+    "FFFRRRFFXRRRFFFRROFFFF",
+    "FOFFFFFFFFFFFFFFFOFXFF",
+    "FFFFFFFFFFFFFFOFFOFFFF",
+    "FOFOFRFFFFORFFFFRFFFFF",
+    "FFOFFFFFFFOOFFFFFFFFFF"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 7
+    },
+    {
+      "q": 19,
+      "r": 6
+    }
+  ],
+  "objective": {
+    "type": "domination",
+    "value": 6,
+    "target": 150
+  },
+  "unlock": 5,
+  "tags": [
+    "grid",
+    "industrial"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "kilauea_vent",
+  "name": "Kilauea Vent",
+  "environment": "volcanic",
+  "description": "A glowing vent sits at the heart of a ring of lava and collapsed basalt.",
+  "size": [
+    18,
+    14
+  ],
+  "difficulty": 4,
+  "seed": 110,
+  "terrain": [
+    "PPPPPPPPPPPPPPPPPP",
+    "PPPPPPOPPPPPPPPPPP",
+    "PPPOPPPOPRRRRPPPPP",
+    "PPPPPPPCCLLLRPPPPP",
+    "PPPPPPPCCCLLLRPPPP",
+    "PPPPPPPCCCCLLRPPPO",
+    "PPPPPRPLCCCCLLPPPP",
+    "PPPPRPPCCCCCCCPOPP",
+    "PPPPPRPLCCCCCCCPPP",
+    "PPPPPPPPOCCCCCPPPO",
+    "PPPPPPPPPLLLLRPPPP",
+    "PPPPPPPOPLLLRPPPPP",
+    "PPPPPPPOPRRRRPPPPP",
+    "PPPOPPPPPPPPPPPPPP"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 7
+    },
+    {
+      "q": 15,
+      "r": 6
+    }
+  ],
+  "objective": {
+    "type": "annihilation",
+    "value": 1,
+    "target": 0
+  },
+  "unlock": 9,
+  "tags": [
+    "concentric",
+    "lava"
+  ]
+}

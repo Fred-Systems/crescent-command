@@ -1,0 +1,52 @@
+{
+  "id": "dark_side",
+  "name": "Dark Side",
+  "environment": "lunar_plain",
+  "description": "Vast black maria and bright highlands make navigation a deadly art.",
+  "size": [
+    24,
+    18
+  ],
+  "difficulty": 5,
+  "seed": 121,
+  "terrain": [
+    "PPPPPCCCCCPPPPCCCCCPPPPP",
+    "PPPPCCCCCCPPPCCCCCCPPPPP",
+    "PPCPCOCCCCCCPCCCCCCCCPPP",
+    "OPPOOCCCCCPPCCCCCOCPOPPP",
+    "PPPCCCCCCCPPCCCCCCCPPPPP",
+    "PROCCCCCCCPCCCCCCCCPPPPP",
+    "ORPCOCCCCPCCCCCCCOOPPPOP",
+    "PPROCCCCPPPCCOCPPPPPPPPP",
+    "PPRPCCCCPPPPCOCRPPPPPPPP",
+    "PPPCPPPCCCPOCOOROPPPPPPP",
+    "PPRRPPPCCCCPPPRPPPPPPPPP",
+    "PPPORRRRCCCCPPOPPPPPPPPP",
+    "OPPOPRRRRRCPPPPPPPPPPPPP",
+    "PPPPRRRRCCRRPPPPPPPPPPPP",
+    "POPPRPRRRPCOROPPPPPPPPPP",
+    "PPPPPPPPPPPPOPRRRPPPPPPP",
+    "PPPPPPPPPPPPPPOPRRPPPPPP",
+    "PPPPPPPPPPPPPPPPPPPPPPPP"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 9
+    },
+    {
+      "q": 21,
+      "r": 8
+    }
+  ],
+  "objective": {
+    "type": "survival",
+    "value": 300,
+    "target": 0
+  },
+  "unlock": 20,
+  "tags": [
+    "large",
+    "irregular"
+  ]
+}

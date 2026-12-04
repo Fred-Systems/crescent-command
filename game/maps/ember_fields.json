@@ -1,0 +1,54 @@
+{
+  "id": "ember_fields",
+  "name": "Ember Fields",
+  "environment": "volcanic",
+  "description": "Meandering lava rivers divide the ember fields into three contested islands.",
+  "size": [
+    22,
+    16
+  ],
+  "difficulty": 4,
+  "seed": 109,
+  "terrain": [
+    "PPPPPLLLLPPPLOLLPPPPPP",
+    "OPPPPLLLLLLLLLLLPPPPPP",
+    "POPPPPRLLLLLLLLLLLPPOP",
+    "PPPOPPLCCLOPPLLCCLPPPP",
+    "PPPOPPLCCCOPOPOCOCLPPP",
+    "PPPPPPLCCLPPPPPOCLPPPP",
+    "PPPPPPPPPPPPPPPPPPPPPP",
+    "PPPPLLCCPPPPLLRLLPPPPP",
+    "PPPPLLCCCPPPLLLLLLPPPP",
+    "PPPPLLCCPPPPLLLLLPPPPP",
+    "POPPOPLLPPPPCCLLPPPPPP",
+    "PPPPPPPPPPPCCCPPPPPPOP",
+    "PPCCOPPLLLLPCCPOPLLPPP",
+    "PCCCLLLOLLLRPPPPLLLROO",
+    "PPCCLLLLLLLLLPPPRLLLPP",
+    "PPPLLLPPPLLLLPPPPLLLPP"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 4
+    },
+    {
+      "q": 19,
+      "r": 11
+    },
+    {
+      "q": 11,
+      "r": 8
+    }
+  ],
+  "objective": {
+    "type": "domination",
+    "value": 6,
+    "target": 150
+  },
+  "unlock": 8,
+  "tags": [
+    "three_way",
+    "lava"
+  ]
+}

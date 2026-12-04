@@ -1,0 +1,49 @@
+{
+  "id": "glacier_run",
+  "name": "Glacier Run",
+  "environment": "frozen_moon",
+  "description": "A winding ice channel offers the only soft ground between two frozen banks.",
+  "size": [
+    24,
+    15
+  ],
+  "difficulty": 3,
+  "seed": 107,
+  "terrain": [
+    "PPPPPPPPPPPPPPPPPPPPPPPP",
+    "PPPPPPPPPPOOPPPPPPPPCCRR",
+    "POPOPPPPIIIIRPPPPPPRCCCI",
+    "PPPPPPPIIIIOCCPPPPPICCII",
+    "OOPPRPIIIIIICCOPPPRIIIII",
+    "PRPRPIIIIIIICCRPRRIIIIII",
+    "IIIRRIIIIIIICCIRPIIIIIII",
+    "IIPRIIIIIIICCCIIIIIIIPRP",
+    "IIIIIIIIIPRICCIIIIIIIPPP",
+    "IIIIIIIIRPPPIIIIIOIIIRPP",
+    "IIIIIIIRPPPPIIIOCCCCRPPP",
+    "PIIIIIIPPPOPRIICCCOCPPPP",
+    "PIIIIIRPPPPPRRICCCCCPOPP",
+    "PPRRPRPPPPPPPPOCCPPPOPPP",
+    "PPPPPPPPPPPPOPPPPPPPPPPP"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 7
+    },
+    {
+      "q": 21,
+      "r": 7
+    }
+  ],
+  "objective": {
+    "type": "annihilation",
+    "value": 1,
+    "target": 0
+  },
+  "unlock": 6,
+  "tags": [
+    "ice",
+    "channel"
+  ]
+}

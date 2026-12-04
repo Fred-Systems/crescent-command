@@ -1,0 +1,50 @@
+{
+  "id": "iron_vein",
+  "name": "Iron Vein",
+  "environment": "highlands",
+  "description": "Diagonal seams of exposed ore run beneath the shoulders of the highlands.",
+  "size": [
+    20,
+    16
+  ],
+  "difficulty": 4,
+  "seed": 113,
+  "terrain": [
+    "PPPPPPPPPPPPPPPPPPPP",
+    "PPRPOPRPRCCPROCCPPPP",
+    "PPPRPOPROCCOPRCCCPPP",
+    "RPOORPOORCCPOOCCPPPP",
+    "PROPPRPOORPRPCCRPPPP",
+    "POPCCPPPPPPPCCCPPPPP",
+    "POOCCCPRPOORPCCOORPP",
+    "RPOCCPPPRPOPRPRPOPRP",
+    "PRPOPRPPPRPOPRPRPOPR",
+    "PRPOORPPPRPOORPRCCOR",
+    "PPPPPPPPPPPPPPPOCCCP",
+    "PCCRPOPRPPPRPOPROCPO",
+    "PCCCRPOORPPPRPOORORP",
+    "PCCPPRPOPRPPPRPOORPR",
+    "PPPPPPRPOPRPPPRPOPRP",
+    "PPPPPPPPPPPPPPPPPPPP"
+  ],
+  "starts": [
+    {
+      "q": 2,
+      "r": 8
+    },
+    {
+      "q": 17,
+      "r": 7
+    }
+  ],
+  "objective": {
+    "type": "domination",
+    "value": 6,
+    "target": 150
+  },
+  "unlock": 12,
+  "tags": [
+    "ore",
+    "diagonal"
+  ]
+}
