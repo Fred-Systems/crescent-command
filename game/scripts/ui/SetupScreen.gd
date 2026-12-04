@@ -1,0 +1,171 @@
+extends Control
+
+signal match_started(config)
+signal back
+
+var mode: String = "skirmish"
+var selected_map: String = "cradle_basin"
+var detail: VBoxContainer = null
+var enemy_box: VBoxContainer = null
+var enemies: Array = []
+var difficulty_option: OptionButton = null
+var economy_option: OptionButton = null
+
+func initialize(p_mode: String) -> void:
+	mode = p_mode
+
+func _ready() -> void:
+	add_child(UI.background())
+	add_child(UI.shade(Color(0.02, 0.03, 0.08, 0.8)))
+	var root: VBoxContainer = UI.box(true, 10)
+	UI.fill(root, 20)
+	add_child(root)
+	var head: HBoxContainer = UI.box(false, 12)
+	var back_b: Button = UI.button("< BACK", Vector2(130, 46))
+	back_b.pressed.connect(func(): back.emit())
+	head.add_child(back_b)
+	head.add_child(UI.label("OPERATION SETUP  /  " + mode.to_upper(), 25, UI.ACCENT))
+	root.add_child(head)
+	var body: HBoxContainer = UI.box(false, 16)
+	body.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	root.add_child(body)
+	var left: PanelContainer = UI.panel()
+	left.custom_minimum_size = Vector2(430, 0)
+	body.add_child(left)
+	var scroll: ScrollContainer = ScrollContainer.new()
+	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	left.add_child(scroll)
+	var grid: GridContainer = GridContainer.new()
+	grid.columns = 2
+	grid.add_theme_constant_override("hseparation", 8)
+	grid.add_theme_constant_override("vseparation", 8)
+	scroll.add_child(grid)
+	var ids: Array = ContentDB.map_ids()
+	if mode == "tutorial":
+		ids = ["cradle_basin"]
+	selected_map = str(ids[0]) if not ids.is_empty() else "cradle_basin"
+	for id in ids:
+		var def: Dictionary = ContentDB.map_def(id)
+		var size: Array = def.get("size", [0, 0])
+		var b: Button = UI.button("%s\n%s  %dx%d" % [str(def.get("name", id)), str(def.get("environment", "")), int(size[0]), int(size[1])], Vector2(190, 62))
+		b.pressed.connect(_select_map.bind(id))
+		grid.add_child(b)
+	var right: PanelContainer = UI.panel()
+	right.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	body.add_child(right)
+	detail = UI.box(true, 9)
+	right.add_child(detail)
+	enemy_box = UI.box(true, 6)
+	difficulty_option = _options("DIFFICULTY", _difficulty_ids(), SettingsManager.difficulty)
+	economy_option = _options("STARTING RESOURCES", ["standard", "rich", "lean"], "standard")
+	_select_map(selected_map)
+
+func _difficulty_ids() -> Array:
+	var list: Array = []
+	for d in ContentDB.difficulties.values():
+		list.append(str(d["id"]))
+	return list
+
+func _options(title: String, values: Array, default: String) -> OptionButton:
+	var row: HBoxContainer = UI.box(false, 10)
+	var l: Label = UI.label(title, 17, UI.MUTED)
+	l.custom_minimum_size = Vector2(200, 0)
+	row.add_child(l)
+	var o: OptionButton = OptionButton.new()
+	o.custom_minimum_size = Vector2(210, 40)
+	for v in values:
+		o.add_item(str(v).capitalize())
+		if str(v) == default:
+			o.select(o.item_count - 1)
+	row.add_child(o)
+	detail.add_child(row)
+	return o
+
+func _select_map(id: String) -> void:
+	selected_map = id
+	for child in detail.get_children():
+		child.queue_free()
+	var def: Dictionary = ContentDB.map_def(id)
+	detail.add_child(UI.label(str(def.get("name", id)), 26, UI.ACCENT))
+	detail.add_child(UI.label(str(def.get("description", "")), 16))
+	var size: Array = def.get("size", [0, 0])
+	detail.add_child(UI.label("Terrain %dx%d   |   Starts %d   |   Threat %d" % [int(size[0]), int(size[1]), (def.get("starts", []) as Array).size(), int(def.get("difficulty", 1))], 15, UI.MUTED))
+	var obj: Dictionary = def.get("objective", {})
+	detail.add_child(UI.label("Victory: " + str(obj.get("type", "annihilation")).to_upper() + "   " + str(obj.get("value", "")), 16, UI.WARM))
+	detail.add_child(UI.label(" ", 6))
+	difficulty_option = _options("AI DIFFICULTY", _difficulty_ids(), SettingsManager.difficulty)
+	economy_option = _options("STARTING RESOURCES", ["standard", "rich", "lean"], "standard")
+	detail.add_child(UI.label("OPPONENTS", 17, UI.MUTED))
+	var count_row: HBoxContainer = UI.box(false, 10)
+	var count: OptionButton = OptionButton.new()
+	count.add_item("1 opponent")
+	count.add_item("2 opponents")
+	count.add_item("3 opponents")
+	count.select(0 if mode == "tutorial" else mini(1, maxi(0, (def.get("starts", []) as Array).size() - 1)))
+	if (def.get("starts", []) as Array).size() < 3:
+		count_item_disable(count, 2)
+	count.item_selected.connect(func(_idx): _rebuild_enemies(count.selected))
+	count_row.add_child(count)
+	detail.add_child(count_row)
+	if mode == "tutorial":
+		count.select(0)
+	enemy_box = UI.box(true, 6)
+	_rebuild_enemies(count.selected + 1 if mode != "tutorial" else 1)
+	var start_b: Button = UI.button("BEGIN OPERATION", Vector2(260, 54), UI.GREEN)
+	start_b.pressed.connect(_start)
+	detail.add_child(start_b)
+
+func count_item_disable(o: OptionButton, idx: int) -> void:
+	o.set_item_disabled(idx, true)
+
+func _rebuild_enemies(count: int) -> void:
+	if enemy_box == null:
+		return
+	for c in enemy_box.get_children():
+		c.queue_free()
+	enemies = []
+	var pids: Array = []
+	for p in ContentDB.personalities.values():
+		pids.append(str(p["id"]))
+	for i in range(count):
+		var row: HBoxContainer = UI.box(false, 8)
+		row.add_child(UI.label("RIVAL %d" % (i + 1), 15, UI.MUTED))
+		var o: OptionButton = OptionButton.new()
+		o.custom_minimum_size = Vector2(190, 38)
+		for pid in pids:
+			var pd: Dictionary = ContentDB.personalities[pid]
+			o.add_item(str(pd.get("name", pid)))
+		o.select(i % o.item_count)
+		row.add_child(o)
+		enemy_box.add_child(row)
+		enemies.append(o)
+	detail.add_child(enemy_box)
+
+func _start() -> void:
+	var players: Array = [{"human": true, "name": "Command"}]
+	var pids: Array = []
+	for p in ContentDB.personalities.values():
+		pids.append(str(p["id"]))
+	for i in range(enemies.size()):
+		var o: OptionButton = enemies[i]
+		var idx: int = o.selected
+		var pid: String = pids[clampi(idx, 0, pids.size() - 1)]
+		players.append({
+			"human": false,
+			"name": str(ContentDB.personalities[pid].get("name", "Rival")),
+			"personality": pid,
+			"difficulty": "cadet" if mode == "tutorial" else _difficulty_ids()[difficulty_option.selected]
+		})
+	var config: Dictionary = {
+		"mode": mode,
+		"map_id": selected_map,
+		"players": players,
+		"resources": economy_option.get_item_text(economy_option.selected).to_lower(),
+		"difficulty": _difficulty_ids()[difficulty_option.selected]
+	}
+	if mode == "tutorial":
+		config["tutorial"] = true
+	SettingsManager.difficulty = config["difficulty"]
+	SettingsManager.default_map = selected_map
+	SettingsManager.save_settings()
+	match_started.emit(config)
