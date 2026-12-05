@@ -29,6 +29,8 @@ Coverage:
 - Save/load: serialization round trip, resource restoration, slot file and metadata.
 - Victory: annihilation victory, HQ-loss defeat, survival victory, domination victory.
 - UI smoke: all nine UI screens construct, camera transform, zoom clamping, tap resolution.
+  The 1.1.0 UI pass added Material 3-style components, scrolling menus and compact/tiny HUD
+  layouts; the same suite is run after the rewrite.
 
 ## Content validators
 

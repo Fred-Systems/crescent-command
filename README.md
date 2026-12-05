@@ -6,7 +6,7 @@ and destroy rival command cores before yours falls.
 
 - **Engine:** Godot 4.3+ (release APK built with Godot 4.7.2 and its Android export templates)
 - **Package:** `com.seleneworkshop.crescentcommand`
-- **Version:** 1.0.0 (versionCode 1)
+- **Version:** 1.1.0 (versionCode 2)
 - **Release APK:** [`builds/release/CrescentCommand.apk`](builds/release/CrescentCommand.apk)
 - **Orientation:** landscape, immersive
 - **Minimum Android:** API 24 (Android 7.0)
@@ -34,6 +34,8 @@ and destroy rival command cores before yours falls.
 - Original procedural artwork (47 PNGs), original synthesized music and SFX (17 WAVs),
   separate music/effects/interface volume buses.
 - Persistent settings, progression, achievements, three save slots and load interface.
+- In-app update checker against GitHub Releases with direct APK download/install on Android
+  (always signed with the same permanent release key).
 
 ## Controls
 
@@ -90,6 +92,8 @@ Signing material is intentionally **outside** the repository; see
 - Local multiplayer and online matchmaking are **not implemented**; they are not shown as
   playable menu options. The simulation supports multiple AI or human-flagged seats, but
   the in-game HUD binds controls to a single local commander.
+- In-app install needs the one-time "Install unknown apps" consent on Android 8+; the APK
+  must be signed with the same key as the installed app (guaranteed by this project).
 - Installation/launch on a physical device or emulator was **not performed** in the build
   environment (no emulator image or device, and the installed `adb` binary does not match
   the host architecture). APK packaging, manifest, assets and signature were verified.

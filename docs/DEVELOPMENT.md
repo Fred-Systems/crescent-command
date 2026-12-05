@@ -4,7 +4,7 @@
 
 Godot 4.x, GDScript, no external runtime dependencies. `game/project.godot` declares five
 autoloads: `Events` (signal bus), `ContentDB` (JSON data/maps), `SettingsManager`,
-`Progression` and `AudioManager`.
+`Progression`, `AudioManager` and `UpdateManager`.
 
 | Layer | Files | Responsibility |
 | --- | --- | --- |
@@ -13,6 +13,7 @@ autoloads: `Events` (signal bus), `ContentDB` (JSON data/maps), `SettingsManager
 | Rendering/input | `scripts/game/MapView.gd` | hex rendering, glow/network links, particles, touch/mouse camera |
 | AI | `scripts/ai/AIController.gd` | weighted decision-making per personality/difficulty |
 | UI | `scripts/ui/*.gd` | all menus, HUD, minimap, overlays built in code with a shared factory |
+| Updates | `scripts/systems/UpdateManager.gd` | GitHub Releases check, APK download, Android install intent via AndroidRuntime/JavaClassWrapper |
 | Orchestration | `scripts/main.gd` | screen lifecycle, match start, save/load, results |
 
 No scene files are needed for individual entities: UI and entities are constructed in GDScript.

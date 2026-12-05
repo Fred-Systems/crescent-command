@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.1.0 — 2026-12-04
+
+- Reworked every menu and the HUD in a Material 3-inspired Godot design system with tonal
+  colors, elevated cards, chips and a consistent type scale.
+- Made all menus scrollable and added compact/tiny responsive HUD layouts for 2.8-inch
+  landscape phones; no fixed panels exceed the viewport.
+- Added in-app update check against GitHub Releases, APK download with progress, and direct
+  install via AndroidRuntime/JavaClassWrapper. The release key is unchanged.
+- Declared INTERNET and REQUEST_INSTALL_PACKAGES permissions only.
+
 ## 1.0.0 — 2026-12-04
 
 First complete release of Crescent Command.

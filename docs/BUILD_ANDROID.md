@@ -85,6 +85,7 @@ apkanalyzer manifest application-id builds/release/CrescentCommand.apk
 
 Expected: signer SHA-256 `7A181415E2E54E290AAFEB4C5D1C1B1A3C7F1975D16B1699CA320F066373B686`,
 application id `com.seleneworkshop.crescentcommand`, `screenOrientation="0"` (landscape).
+Declared permissions: `INTERNET` and `REQUEST_INSTALL_PACKAGES` only.
 
 ## Environment used for the delivered build
 
